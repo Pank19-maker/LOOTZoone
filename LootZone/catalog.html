@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explorează catalogul LootZone cu skinuri CS2, Dota 2, Valorant, conturi Fortnite, monede EA FC și carduri cadou.">
+  <title>Catalog — LootZone</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.jpg" alt="LootZone Logo">
+      </a>
+      <div class="nav-menu">
+        <a href="index.html">🏠 Acasă</a>
+        <a href="catalog.html">🛍️ Catalog</a>
+        <a href="categories.html">📂 Categorii</a>
+        <a href="about.html">ℹ️ Despre Noi</a>
+        <a href="faq.html">❓ FAQ</a>
+        <a href="contact.html">📧 Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-cart" title="Coș de cumpărături">
+          🛒
+          <span class="cart-badge">0</span>
+        </a>
+        <a href="login.html" class="btn btn-outline btn-sm">Autentificare</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Înregistrare</a>
+      </div>
+      <div class="nav-toggle" aria-label="Meniu mobil">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-overlay"></div>
+
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Acasă</a>
+        <span class="separator">›</span>
+        <span class="current">Catalog</span>
+      </div>
+      <h1>Catalogul <span class="text-primary">LootZone</span></h1>
+      <p>Filtrează, caută și adaugă rapid în coș obiecte virtuale verificate</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="catalog-layout">
+        <aside class="filters-sidebar">
+          <div class="filter-group">
+            <h4>🔎 Căutare Rapidă</h4>
+            <div class="catalog-search-box" style="margin-bottom:0;">
+              <span class="catalog-search-icon">🔍</span>
+              <input type="text" id="catalog-search" class="form-input" placeholder="Ex: Karambit, Robux, Vandal...">
+            </div>
+          </div>
+          <div class="filter-group">
+            <h4>🎮 Joc</h4>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="game" value="cs2"> Counter-Strike 2</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="game" value="dota2"> Dota 2</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="game" value="fortnite"> Fortnite</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="game" value="valorant"> Valorant</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="game" value="eafc"> FIFA / EA FC 25</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="game" value="wow"> World of Warcraft</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="game" value="minecraft"> Minecraft</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="game" value="roblox"> Roblox</label>
+          </div>
+          <div class="filter-group">
+            <h4>📦 Tip Produs</h4>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="type" value="skin"> Skinuri &amp; Cosmetice</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="type" value="arma"> Arme &amp; Cuțite</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="type" value="cont"> Conturi Verificate</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="type" value="moneda"> Monedă In-Game</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="type" value="giftcard"> Gift Cards</label>
+          </div>
+          <div class="filter-group">
+            <h4>💰 Preț ($)</h4>
+            <div class="price-range">
+              <input type="number" id="price-min" placeholder="Min" min="0">
+              <span style="color:var(--text-muted);">—</span>
+              <input type="number" id="price-max" placeholder="Max" min="0">
+            </div>
+          </div>
+          <div class="filter-group">
+            <h4>⭐ Rating Minim</h4>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="rating" value="4.8"> 4.8+ Stele</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="rating" value="4.5"> 4.5+ Stele</label>
+          </div>
+          <div class="filter-group">
+            <h4>📊 Raritate</h4>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="rarity" value="legendar"> Legendar</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="rarity" value="epic"> Epic</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="rarity" value="rar"> Rar</label>
+            <label class="filter-option"><input type="checkbox" class="filter-checkbox" data-filter="rarity" value="comun"> Standard / Card</label>
+          </div>
+          <div class="filter-actions">
+            <button id="apply-filters-btn" class="btn btn-primary" style="flex:1;">Aplică</button>
+            <button id="reset-filters-btn" class="btn btn-ghost">Reset</button>
+          </div>
+        </aside>
+
+        <div>
+          <div class="catalog-toolbar">
+            <span id="catalog-count">Se încarcă produsele...</span>
+            <select id="catalog-sort" class="sort-select">
+              <option value="recommended">Sortare: Recomandate</option>
+              <option value="price-asc">Preț: Mic → Mare</option>
+              <option value="price-desc">Preț: Mare → Mic</option>
+              <option value="popular">Cele mai populare</option>
+              <option value="rating">Rating maxim</option>
+            </select>
+          </div>
+
+          <div id="catalog-grid" class="cards-grid">
+            <!-- Rendered dynamically by js/main.js -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.jpg" alt="LootZone">
+          <p>Cea mai sigură platformă pentru tranzacționarea obiectelor virtuale din jocurile tale preferate. Cumpără și vinde rapid cu protecție Escrow.</p>
+          <div class="footer-social">
+            <a href="contact.html" title="Discord">💬</a>
+            <a href="contact.html" title="Suport Email">📧</a>
+            <a href="about.html" title="Comunitate">🌐</a>
+            <a href="catalog.html" title="Marketplace">🎮</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Platformă</h4>
+          <a href="catalog.html">Catalog</a>
+          <a href="categories.html">Categorii</a>
+          <a href="product.html">Produs Popular</a>
+          <a href="cart.html">Coșul Meu</a>
+        </div>
+        <div class="footer-links">
+          <h4>Companie</h4>
+          <a href="about.html">Despre Noi</a>
+          <a href="contact.html">Contact</a>
+          <a href="faq.html">Întrebări Frecvente</a>
+          <a href="register.html">Creează Cont</a>
+        </div>
+        <div class="footer-links">
+          <h4>Suport &amp; Siguranță</h4>
+          <a href="faq.html#escrow">Protecție Escrow</a>
+          <a href="faq.html#securitate">Securitate &amp; 2FA</a>
+          <a href="faq.html#tranzactii">Comisioane &amp; Plăți</a>
+          <a href="contact.html">Raportează o Problemă</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 LootZone. Toate drepturile rezervate.</span>
+        <div class="footer-bottom-links">
+          <a href="faq.html">Termeni</a>
+          <a href="faq.html#securitate">Confidențialitate</a>
+          <a href="contact.html">Asistență 24/7</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="scroll-top" title="Înapoi sus">↑</div>
+  <script src="js/main.js"></script>
+</body>
+</html>

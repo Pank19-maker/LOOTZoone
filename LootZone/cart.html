@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Revizuiește produsele virtuale selectate în coșul LootZone și finalizează comanda.">
+  <title>Coșul Meu — LootZone</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.jpg" alt="LootZone Logo">
+      </a>
+      <div class="nav-menu">
+        <a href="index.html">🏠 Acasă</a>
+        <a href="catalog.html">🛍️ Catalog</a>
+        <a href="categories.html">📂 Categorii</a>
+        <a href="about.html">ℹ️ Despre Noi</a>
+        <a href="faq.html">❓ FAQ</a>
+        <a href="contact.html">📧 Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-cart" title="Coș de cumpărături">
+          🛒
+          <span class="cart-badge">0</span>
+        </a>
+        <a href="login.html" class="btn btn-outline btn-sm">Autentificare</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Înregistrare</a>
+      </div>
+      <div class="nav-toggle" aria-label="Meniu mobil">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-overlay"></div>
+
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Acasă</a>
+        <span class="separator">›</span>
+        <span class="current">Coșul Meu</span>
+      </div>
+      <h1>Coșul <span class="text-primary">Meu</span></h1>
+      <p>Revizuiește produsele selectate și finalizează comanda în siguranță</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="cart-layout">
+        <div class="cart-items">
+          <!-- Rendered dynamically by js/main.js -->
+        </div>
+
+        <div class="cart-summary">
+          <h3>Sumar Comandă</h3>
+          <div class="cart-summary-row">
+            <span>Subtotal</span>
+            <span class="summary-subtotal">$0.00</span>
+          </div>
+          <div id="discount-row" class="cart-summary-row" style="display:none; color:var(--primary);">
+            <span>Reducere (LOOT10)</span>
+            <span class="summary-discount">-$0.00</span>
+          </div>
+          <div class="cart-summary-row">
+            <span>Protecție Escrow (5%)</span>
+            <span class="summary-tax">$0.00</span>
+          </div>
+          <div class="cart-summary-row">
+            <span>Livrare Digitală</span>
+            <span style="color:var(--primary);">Gratuită</span>
+          </div>
+          <div class="cart-summary-row total">
+            <span>Total</span>
+            <span class="summary-total">$0.00</span>
+          </div>
+
+          <div class="cart-promo">
+            <input id="promo-input" type="text" class="form-input" placeholder="Cod promo (ex: LOOT10)">
+            <button type="button" class="btn btn-outline btn-sm" onclick="applyPromoCode()">Aplică</button>
+          </div>
+          <div id="promo-note" class="cart-promo-note">Folosește codul <strong>LOOT10</strong> pentru 10% reducere.</div>
+
+          <button type="button" class="btn btn-primary btn-lg" style="width:100%;margin-top:16px;" onclick="completeOrder()">
+            🔒 Finalizează Comanda
+          </button>
+
+          <div style="margin-top:16px;text-align:center;">
+            <div style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px;">Plăți securizate prin:</div>
+            <div style="display:flex;justify-content:center;gap:8px;flex-wrap:wrap;">
+              <span class="tag tag-blue">💳 Visa</span>
+              <span class="tag tag-blue">💳 Mastercard</span>
+              <span class="tag tag-gold">💰 PayPal</span>
+              <span class="tag tag-green">₿ Crypto</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <div class="cta-banner fade-in">
+        <h2>Continuă <span class="text-primary">Cumpărăturile</span></h2>
+        <p>Descoperă și mai multe skinuri, conturi și gift carduri în catalogul nostru.</p>
+        <a href="catalog.html" class="btn btn-primary btn-lg">🛍️ Înapoi la Catalog</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.jpg" alt="LootZone">
+          <p>Cea mai sigură platformă pentru tranzacționarea obiectelor virtuale din jocurile tale preferate. Cumpără și vinde rapid cu protecție Escrow.</p>
+          <div class="footer-social">
+            <a href="contact.html" title="Discord">💬</a>
+            <a href="contact.html" title="Suport Email">📧</a>
+            <a href="about.html" title="Comunitate">🌐</a>
+            <a href="catalog.html" title="Marketplace">🎮</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Platformă</h4>
+          <a href="catalog.html">Catalog</a>
+          <a href="categories.html">Categorii</a>
+          <a href="product.html">Produs Popular</a>
+          <a href="cart.html">Coșul Meu</a>
+        </div>
+        <div class="footer-links">
+          <h4>Companie</h4>
+          <a href="about.html">Despre Noi</a>
+          <a href="contact.html">Contact</a>
+          <a href="faq.html">Întrebări Frecvente</a>
+          <a href="register.html">Creează Cont</a>
+        </div>
+        <div class="footer-links">
+          <h4>Suport &amp; Siguranță</h4>
+          <a href="faq.html#escrow">Protecție Escrow</a>
+          <a href="faq.html#securitate">Securitate &amp; 2FA</a>
+          <a href="faq.html#tranzactii">Comisioane &amp; Plăți</a>
+          <a href="contact.html">Raportează o Problemă</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 LootZone. Toate drepturile rezervate.</span>
+        <div class="footer-bottom-links">
+          <a href="faq.html">Termeni</a>
+          <a href="faq.html#securitate">Confidențialitate</a>
+          <a href="contact.html">Asistență 24/7</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="scroll-top" title="Înapoi sus">↑</div>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Specificații complete, preț și verificare Escrow pentru obiectele virtuale LootZone.">
+  <title>Detalii Produs — LootZone</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.jpg" alt="LootZone Logo">
+      </a>
+      <div class="nav-menu">
+        <a href="index.html">🏠 Acasă</a>
+        <a href="catalog.html">🛍️ Catalog</a>
+        <a href="categories.html">📂 Categorii</a>
+        <a href="about.html">ℹ️ Despre Noi</a>
+        <a href="faq.html">❓ FAQ</a>
+        <a href="contact.html">📧 Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-cart" title="Coș de cumpărături">
+          🛒
+          <span class="cart-badge">0</span>
+        </a>
+        <a href="login.html" class="btn btn-outline btn-sm">Autentificare</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Înregistrare</a>
+      </div>
+      <div class="nav-toggle" aria-label="Meniu mobil">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-overlay"></div>
+
+  <div class="page-header">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Acasă</a>
+        <span class="separator">›</span>
+        <a href="catalog.html">Catalog</a>
+        <span class="separator">›</span>
+        <span id="product-breadcrumb-game">CS2</span>
+        <span class="separator">›</span>
+        <span class="current" id="product-breadcrumb-title">Karambit | Fade</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="section" style="padding-top: 40px;">
+    <div class="container">
+      <div id="product-detail-container" class="product-detail">
+        <div class="product-gallery">
+          <div id="product-main-img" class="product-main-image">
+            <img src="images/karambit-fade.png" alt="Karambit Fade">
+          </div>
+          <div class="product-thumbnails">
+            <div class="product-thumb active"><img src="images/karambit-fade.png" alt="Karambit Fade"></div>
+            <div class="product-thumb"><img src="images/butterfly-marble.png" alt="Butterfly Marble Fade"></div>
+            <div class="product-thumb"><img src="images/m9-tiger.png" alt="M9 Tiger Tooth"></div>
+            <div class="product-thumb"><img src="images/ak47-fireserpent.png" alt="AK-47 Fire Serpent"></div>
+          </div>
+        </div>
+
+        <div class="product-info">
+          <div class="product-meta">
+            <span id="product-game-badge" class="product-game-badge">CS2</span>
+            <div class="product-rating">⭐⭐⭐⭐⭐ <span id="product-rating-text">(127 recenzii)</span></div>
+            <span id="product-status-tag" class="tag tag-gold">🔥 HOT</span>
+          </div>
+
+          <h1 id="product-title">Karambit | Fade — Factory New</h1>
+
+          <div id="product-price-box" class="product-price-box">
+            <span class="product-price-current">$849.99</span>
+            <span class="product-price-original">$1,099.99</span>
+            <span class="product-discount">-23%</span>
+            <div style="margin-top:8px;font-size:0.85rem;color:var(--text-muted);">💚 Economisești $250.00</div>
+          </div>
+
+          <div id="product-description" class="product-description">
+            <p>Cuțit Karambit cu pattern Fade complet, calitate Factory New și verificare Escrow LootZone.</p>
+          </div>
+
+          <div class="product-features">
+            <h4 style="margin-bottom:12px;">Specificații Verificate:</h4>
+            <ul id="product-specs-list">
+              <li>Calitate: Factory New</li>
+              <li>Tranzacționabil imediat</li>
+              <li>Protecție Escrow inclusă</li>
+            </ul>
+          </div>
+
+          <div class="product-actions">
+            <button id="add-to-cart-btn" class="btn btn-primary btn-lg" style="flex:1;">🛒 Adaugă în Coș</button>
+            <button id="wishlist-btn" class="btn btn-outline btn-lg btn-wishlist" title="Salvează la favorite">❤️</button>
+          </div>
+
+          <div class="product-seller">
+            <div id="seller-avatar" class="seller-avatar">VP</div>
+            <div class="seller-info">
+              <h4 id="seller-name">VladPro_Trader ✅</h4>
+              <p id="seller-stats">⭐ 4.9 · 342 tranzacții · Membru din 2022</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Produse <span>Similare</span></h2>
+        <p>Alte obiecte populare pe care le poți adăuga în coș</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card fade-in" onclick="window.location.href='product.html?id=awp-dragon-lore-fn'">
+          <div class="card-image"><span class="card-badge">TRENDING</span><img src="images/awp-dragon.png" alt="AWP Dragon Lore"></div>
+          <div class="card-body"><div class="card-game">CS2</div><div class="card-title">AWP | Dragon Lore — Factory New</div><div class="card-desc">Skin legendar de sniper din colecția Cobblestone.</div><div class="card-footer"><span class="card-price">$1,249.99</span><span class="card-rating">⭐ 4.9</span></div></div>
+        </div>
+        <div class="card fade-in" onclick="window.location.href='product.html?id=m4a4-howl-ft'">
+          <div class="card-image"><span class="card-badge">EPIC</span><img src="images/m4a4-howl.png" alt="M4A4 Howl"></div>
+          <div class="card-body"><div class="card-game">CS2</div><div class="card-title">M4A4 | Howl — Field Tested</div><div class="card-desc">Skin Contraband rar cu sticker Howling Dawn.</div><div class="card-footer"><span class="card-price">$1,899.99</span><span class="card-rating">⭐ 5.0</span></div></div>
+        </div>
+        <div class="card fade-in" onclick="window.location.href='product.html?id=dragonclaw-hook'">
+          <div class="card-image"><span class="card-badge">NOU</span><img src="images/dragonclaw-hook.png" alt="Dragonclaw Hook"></div>
+          <div class="card-body"><div class="card-game">DOTA 2</div><div class="card-title">Dragonclaw Hook — Immortal</div><div class="card-desc">Obiect Immortal clasic pentru Pudge.</div><div class="card-footer"><span class="card-price">$599.99</span><span class="card-rating">⭐ 4.8</span></div></div>
+        </div>
+        <div class="card fade-in" onclick="window.location.href='product.html?id=vandal-champions-2021'">
+          <div class="card-image"><span class="card-badge">RARE</span><img src="images/vandal-champions.png" alt="Champions Vandal"></div>
+          <div class="card-body"><div class="card-game">VALORANT</div><div class="card-title">Champions 2021 Vandal — Bundle</div><div class="card-desc">Ediție limitată cu efecte VFX Champion Aura.</div><div class="card-footer"><span class="card-price">$124.99</span><span class="card-rating">⭐ 4.9</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.jpg" alt="LootZone">
+          <p>Cea mai sigură platformă pentru tranzacționarea obiectelor virtuale din jocurile tale preferate. Cumpără și vinde rapid cu protecție Escrow.</p>
+          <div class="footer-social">
+            <a href="contact.html" title="Discord">💬</a>
+            <a href="contact.html" title="Suport Email">📧</a>
+            <a href="about.html" title="Comunitate">🌐</a>
+            <a href="catalog.html" title="Marketplace">🎮</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Platformă</h4>
+          <a href="catalog.html">Catalog</a>
+          <a href="categories.html">Categorii</a>
+          <a href="product.html">Produs Popular</a>
+          <a href="cart.html">Coșul Meu</a>
+        </div>
+        <div class="footer-links">
+          <h4>Companie</h4>
+          <a href="about.html">Despre Noi</a>
+          <a href="contact.html">Contact</a>
+          <a href="faq.html">Întrebări Frecvente</a>
+          <a href="register.html">Creează Cont</a>
+        </div>
+        <div class="footer-links">
+          <h4>Suport &amp; Siguranță</h4>
+          <a href="faq.html#escrow">Protecție Escrow</a>
+          <a href="faq.html#securitate">Securitate &amp; 2FA</a>
+          <a href="faq.html#tranzactii">Comisioane &amp; Plăți</a>
+          <a href="contact.html">Raportează o Problemă</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 LootZone. Toate drepturile rezervate.</span>
+        <div class="footer-bottom-links">
+          <a href="faq.html">Termeni</a>
+          <a href="faq.html#securitate">Confidențialitate</a>
+          <a href="contact.html">Asistență 24/7</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="scroll-top" title="Înapoi sus">↑</div>
+  <script src="js/main.js"></script>
+</body>
+</html>

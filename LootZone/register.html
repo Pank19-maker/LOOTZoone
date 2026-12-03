@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Creează un cont gratuit pe LootZone și începe să tranzacționezi obiecte virtuale.">
+  <title>Înregistrare — LootZone</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.jpg" alt="LootZone Logo">
+      </a>
+      <div class="nav-menu">
+        <a href="index.html">🏠 Acasă</a>
+        <a href="catalog.html">🛍️ Catalog</a>
+        <a href="categories.html">📂 Categorii</a>
+        <a href="about.html">ℹ️ Despre Noi</a>
+        <a href="faq.html">❓ FAQ</a>
+        <a href="contact.html">📧 Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-cart" title="Coș de cumpărături">
+          🛒
+          <span class="cart-badge">0</span>
+        </a>
+        <a href="login.html" class="btn btn-outline btn-sm">Autentificare</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Înregistrare</a>
+      </div>
+      <div class="nav-toggle" aria-label="Meniu mobil">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-overlay"></div>
+
+  <div class="auth-page">
+    <div class="auth-container">
+      <div class="auth-card fade-in">
+        <div class="auth-header">
+          <a href="index.html"><img src="images/logo.jpg" alt="LootZone" style="height:84px;margin:0 auto 20px;border-radius:10px;"></a>
+          <h2>Creează un Cont</h2>
+          <p>Alătură-te comunității LootZone și începe să tranzacționezi</p>
+        </div>
+
+        <form data-validate data-success="✓ Cont creat cu succes! Bine ai venit pe LootZone.">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+            <div class="form-group">
+              <label class="form-label">Prenume *</label>
+              <input type="text" class="form-input" placeholder="Ion" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Nume *</label>
+              <input type="text" class="form-input" placeholder="Popescu" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Username *</label>
+            <input type="text" class="form-input" placeholder="gamer_pro_42" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email *</label>
+            <input type="email" class="form-input" placeholder="email@exemplu.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Parolă *</label>
+            <input type="password" data-role="password" class="form-input" placeholder="Min. 6 caractere" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Confirmă Parola *</label>
+            <input type="password" data-role="confirm-password" class="form-input" placeholder="Repetă parola" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Jocul Preferat</label>
+            <select class="form-select">
+              <option value="">Selectează un joc...</option>
+              <option>Counter-Strike 2</option>
+              <option>Dota 2</option>
+              <option>Fortnite</option>
+              <option>Valorant</option>
+              <option>EA FC 25</option>
+              <option>World of Warcraft</option>
+              <option>Minecraft</option>
+              <option>Roblox</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-checkbox">
+              <input type="checkbox" required>
+              Sunt de acord cu <a href="faq.html">Termenii</a> și <a href="faq.html#securitate">Confidențialitatea</a>
+            </label>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">🚀 Creează Contul</button>
+        </form>
+
+        <div class="form-divider">sau înregistrează-te cu</div>
+
+        <div class="social-login">
+          <button type="button" class="social-btn" onclick="showToast('Înregistrare Steam disponibilă după configurare API.')">🎮 Steam</button>
+          <button type="button" class="social-btn" onclick="showToast('Înregistrare Discord disponibilă după configurare API.')">💬 Discord</button>
+          <button type="button" class="social-btn" onclick="showToast('Înregistrare Google disponibilă după configurare API.')">🔵 Google</button>
+        </div>
+
+        <div class="auth-footer">
+          Ai deja un cont? <a href="login.html">Autentifică-te</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.jpg" alt="LootZone">
+          <p>Cea mai sigură platformă pentru tranzacționarea obiectelor virtuale din jocurile tale preferate. Cumpără și vinde rapid cu protecție Escrow.</p>
+          <div class="footer-social">
+            <a href="contact.html" title="Discord">💬</a>
+            <a href="contact.html" title="Suport Email">📧</a>
+            <a href="about.html" title="Comunitate">🌐</a>
+            <a href="catalog.html" title="Marketplace">🎮</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Platformă</h4>
+          <a href="catalog.html">Catalog</a>
+          <a href="categories.html">Categorii</a>
+          <a href="product.html">Produs Popular</a>
+          <a href="cart.html">Coșul Meu</a>
+        </div>
+        <div class="footer-links">
+          <h4>Companie</h4>
+          <a href="about.html">Despre Noi</a>
+          <a href="contact.html">Contact</a>
+          <a href="faq.html">Întrebări Frecvente</a>
+          <a href="register.html">Creează Cont</a>
+        </div>
+        <div class="footer-links">
+          <h4>Suport &amp; Siguranță</h4>
+          <a href="faq.html#escrow">Protecție Escrow</a>
+          <a href="faq.html#securitate">Securitate &amp; 2FA</a>
+          <a href="faq.html#tranzactii">Comisioane &amp; Plăți</a>
+          <a href="contact.html">Raportează o Problemă</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 LootZone. Toate drepturile rezervate.</span>
+        <div class="footer-bottom-links">
+          <a href="faq.html">Termeni</a>
+          <a href="faq.html#securitate">Confidențialitate</a>
+          <a href="contact.html">Asistență 24/7</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="scroll-top" title="Înapoi sus">↑</div>
+  <script src="js/main.js"></script>
+</body>
+</html>

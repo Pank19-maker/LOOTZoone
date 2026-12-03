@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LootZone - Cel mai mare marketplace pentru obiecte virtuale din jocuri online. Cumpără și vinde skinuri, arme, conturi și monede.">
+  <title>LootZone — Marketplace Virtual Gaming</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.jpg" type="image/jpeg">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.jpg" alt="LootZone Logo">
+      </a>
+      <div class="nav-menu">
+        <a href="index.html">🏠 Acasă</a>
+        <a href="catalog.html">🛍️ Catalog</a>
+        <a href="categories.html">📂 Categorii</a>
+        <a href="about.html">ℹ️ Despre Noi</a>
+        <a href="faq.html">❓ FAQ</a>
+        <a href="contact.html">📧 Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="cart.html" class="nav-cart" title="Coș de cumpărături">
+          🛒
+          <span class="cart-badge">0</span>
+        </a>
+        <a href="login.html" class="btn btn-outline btn-sm">Autentificare</a>
+        <a href="register.html" class="btn btn-primary btn-sm">Înregistrare</a>
+      </div>
+      <div class="nav-toggle" aria-label="Meniu mobil">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  <div class="nav-overlay"></div>
+
+  <section class="hero">
+    <div class="hero-bg"><canvas id="hero-particles"></canvas></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="live-badge"><span class="notification-dot"></span> Marketplace Online Verificat · Escrow 24/7</div>
+        <h1 class="fade-in">Tranzacționează <span>Obiecte Virtuale</span> în Siguranță</h1>
+        <p class="fade-in">Platformă securizată pentru cumpărarea și vânzarea de skinuri, arme, conturi și obiecte rare din cele mai populare jocuri online.</p>
+        <div class="hero-buttons fade-in">
+          <a href="catalog.html" class="btn btn-primary btn-lg">🛍️ Explorează Catalogul</a>
+          <a href="register.html" class="btn btn-outline btn-lg">🚀 Începe Acum</a>
+        </div>
+        <div class="hero-stats fade-in">
+          <div class="hero-stat">
+            <div class="hero-stat-value" data-counter="50000" data-suffix="+">50,000+</div>
+            <div class="hero-stat-label">Produse Listate</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value" data-counter="25000" data-suffix="+">25,000+</div>
+            <div class="hero-stat-label">Utilizatori Activi</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value" data-counter="99" data-suffix="%">99%</div>
+            <div class="hero-stat-label">Satisfacție Clienți</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <a href="product.html?id=awp-dragon-lore-fn" class="hero-card" style="color: inherit;">
+          <div class="hero-card-header">
+            <span class="hero-card-badge">🔥 TRENDING</span>
+            <span style="color:var(--text-muted);font-size:0.8rem;">Acum 5 min</span>
+          </div>
+          <div class="hero-card-image"><img src="images/awp-dragon.png" alt="AWP Dragon Lore"></div>
+          <div class="hero-card-title">AWP | Dragon Lore — Factory New</div>
+          <div class="hero-card-meta">
+            <span class="hero-card-price">$1,249.99</span>
+            <span class="hero-card-game">CS2</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title fade-in"><h2>Produse <span>Populare</span></h2><p>Cele mai căutate obiecte virtuale din această săptămână</p></div>
+      <div class="cards-grid">
+        <div class="card fade-in" onclick="window.location.href='product.html?id=karambit-fade-fn'">
+          <div class="card-image"><span class="card-badge">HOT</span><img src="images/karambit-fade.png" alt="Karambit Fade"></div>
+          <div class="card-body">
+            <div class="card-game">CS2</div>
+            <div class="card-title">Karambit | Fade — Factory New</div>
+            <div class="card-desc">Cuțit legendar cu pattern Fade complet, StatTrak™ cu 0.0089 float value.</div>
+            <div class="card-footer"><span class="card-price">$849.99</span><span class="card-rating">⭐ 4.9</span></div>
+          </div>
+        </div>
+        <div class="card fade-in" onclick="window.location.href='product.html?id=dragonclaw-hook'">
+          <div class="card-image"><span class="card-badge">NOU</span><img src="images/dragonclaw-hook.png" alt="Dragonclaw Hook"></div>
+          <div class="card-body">
+            <div class="card-game">DOTA 2</div>
+            <div class="card-title">Dragonclaw Hook — Immortal</div>
+            <div class="card-desc">Obiect Immortal pentru Pudge, inscripționat cu gemă prismatică specială.</div>
+            <div class="card-footer"><span class="card-price">$599.99</span><span class="card-rating">⭐ 4.8</span></div>
+          </div>
+        </div>
+        <div class="card fade-in" onclick="window.location.href='product.html?id=fortnite-og-renegade'">
+          <div class="card-image"><span class="card-badge">-30%</span><img src="images/fortnite-renegade.png" alt="Fortnite OG"></div>
+          <div class="card-body">
+            <div class="card-game">FORTNITE</div>
+            <div class="card-title">Cont OG — Renegade Raider</div>
+            <div class="card-desc">Cont verificat cu skin-uri OG rare inclusiv Renegade Raider și Galaxy Skin.</div>
+            <div class="card-footer"><span class="card-price">$349.99 <span class="card-price-old">$499.99</span></span><span class="card-rating">⭐ 4.7</span></div>
+          </div>
+        </div>
+        <div class="card fade-in" onclick="window.location.href='product.html?id=vandal-champions-2021'">
+          <div class="card-image"><span class="card-badge">RARE</span><img src="images/vandal-champions.png" alt="Champions 2021 Vandal"></div>
+          <div class="card-body">
+            <div class="card-game">VALORANT</div>
+            <div class="card-title">Champions 2021 Vandal — Bundle</div>
+            <div class="card-desc">Skin exclusiv Champions Tour 2021, ediție limitată cu efecte VFX speciale.</div>
+            <div class="card-footer"><span class="card-price">$124.99</span><span class="card-rating">⭐ 4.9</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:40px;"><a href="catalog.html" class="btn btn-outline">Vezi Tot Catalogul →</a></div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title fade-in"><h2>Jocuri <span>Suportate</span></h2><p>Tranzacționează obiecte din cele mai populare jocuri online</p></div>
+      <div class="category-grid">
+        <a href="catalog.html?game=cs2" class="category-card fade-in"><span class="category-icon">🔫</span><div class="category-name">Counter-Strike 2</div><div class="category-count">12,450+ produse</div></a>
+        <a href="catalog.html?game=dota2" class="category-card fade-in"><span class="category-icon">🛡️</span><div class="category-name">Dota 2</div><div class="category-count">8,320+ produse</div></a>
+        <a href="catalog.html?game=fortnite" class="category-card fade-in"><span class="category-icon">🏰</span><div class="category-name">Fortnite</div><div class="category-count">6,780+ produse</div></a>
+        <a href="catalog.html?game=valorant" class="category-card fade-in"><span class="category-icon">🗡️</span><div class="category-name">Valorant</div><div class="category-count">5,120+ produse</div></a>
+        <a href="catalog.html?game=eafc" class="category-card fade-in"><span class="category-icon">⚽</span><div class="category-name">FIFA / EA FC</div><div class="category-count">9,200+ produse</div></a>
+        <a href="catalog.html?game=wow" class="category-card fade-in"><span class="category-icon">🐉</span><div class="category-name">World of Warcraft</div><div class="category-count">4,560+ produse</div></a>
+        <a href="catalog.html?game=minecraft" class="category-card fade-in"><span class="category-icon">⛏️</span><div class="category-name">Minecraft</div><div class="category-count">3,890+ produse</div></a>
+        <a href="catalog.html?game=roblox" class="category-card fade-in"><span class="category-icon">🎮</span><div class="category-name">Roblox</div><div class="category-count">7,340+ produse</div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-title fade-in"><h2>De Ce <span>LootZone</span>?</h2><p>Platforma ta de încredere pentru tranzacții gaming sigure și rapide</p></div>
+      <div class="features-grid">
+        <div class="feature-card fade-in"><div class="feature-icon">🔒</div><h4>Tranzacții Securizate</h4><p>Sistem de escrow integrat care protejează atât cumpărătorii cât și vânzătorii până la livrarea confirmată.</p></div>
+        <div class="feature-card fade-in"><div class="feature-icon">⚡</div><h4>Livrare Instantă</h4><p>Majoritatea tranzacțiilor se finalizează în câteva minute prin sistemul nostru automatizat.</p></div>
+        <div class="feature-card fade-in"><div class="feature-icon">💰</div><h4>Prețuri Competitive</h4><p>Comisioane transparente și oferte actualizate în timp real de comunitatea de traderi.</p></div>
+        <div class="feature-card fade-in"><div class="feature-icon">🛡️</div><h4>Protecție Anti-Fraudă</h4><p>Verificarea conturilor și auditarea obiectelor listate pentru siguranță totală.</p></div>
+        <div class="feature-card fade-in"><div class="feature-icon">🌍</div><h4>Comunitate Globală</h4><p>Peste 25,000 de gameri activi care tranzacționează zilnic skinuri, conturi și monede.</p></div>
+        <div class="feature-card fade-in"><div class="feature-icon">🎧</div><h4>Suport 24/7</h4><p>Echipa de suport disponibilă non-stop prin formular, email și Discord.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-title fade-in"><h2>Ce Spun <span>Utilizatorii</span></h2><p>Experiențe reale de la comunitatea noastră</p></div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-in"><div class="testimonial-stars">⭐⭐⭐⭐⭐</div><div class="testimonial-text">"Am vândut peste 200 de skinuri CS2 pe LootZone. Plata a fost întotdeauna la timp și securizată."</div><div class="testimonial-author"><div class="testimonial-avatar">AG</div><div><div class="testimonial-name">Alex Georgescu</div><div class="testimonial-role">Vânzător Premium · 342 tranzacții</div></div></div></div>
+        <div class="testimonial-card fade-in"><div class="testimonial-stars">⭐⭐⭐⭐⭐</div><div class="testimonial-text">"Am găsit un Dragonclaw Hook la un preț incredibil. Tranzacția s-a finalizat în mai puțin de 10 minute."</div><div class="testimonial-author"><div class="testimonial-avatar">MI</div><div><div class="testimonial-name">Maria Ionescu</div><div class="testimonial-role">Cumpărător Verificat · 89 tranzacții</div></div></div></div>
+        <div class="testimonial-card fade-in"><div class="testimonial-stars">⭐⭐⭐⭐⭐</div><div class="testimonial-text">"Cel mai bun marketplace gaming din România. Interfața e intuitivă, prețurile sunt corecte."</div><div class="testimonial-author"><div class="testimonial-avatar">DP</div><div><div class="testimonial-name">Dan Popescu</div><div class="testimonial-role">Trader Pro · 567 tranzacții</div></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner fade-in">
+        <h2>Pregătit să Începi <span class="text-primary">Tranzacționarea</span>?</h2>
+        <p>Alătură-te comunității LootZone și accesează mii de oferte exclusive.</p>
+        <a href="register.html" class="btn btn-primary btn-lg">Creează Cont Gratuit</a>
+        <a href="catalog.html" class="btn btn-outline btn-lg">Vezi Ofertele</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.jpg" alt="LootZone">
+          <p>Cea mai sigură platformă pentru tranzacționarea obiectelor virtuale din jocurile tale preferate. Cumpără și vinde rapid cu protecție Escrow.</p>
+          <div class="footer-social">
+            <a href="contact.html" title="Discord">💬</a>
+            <a href="contact.html" title="Suport Email">📧</a>
+            <a href="about.html" title="Comunitate">🌐</a>
+            <a href="catalog.html" title="Marketplace">🎮</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Platformă</h4>
+          <a href="catalog.html">Catalog</a>
+          <a href="categories.html">Categorii</a>
+          <a href="product.html">Produs Popular</a>
+          <a href="cart.html">Coșul Meu</a>
+        </div>
+        <div class="footer-links">
+          <h4>Companie</h4>
+          <a href="about.html">Despre Noi</a>
+          <a href="contact.html">Contact</a>
+          <a href="faq.html">Întrebări Frecvente</a>
+          <a href="register.html">Creează Cont</a>
+        </div>
+        <div class="footer-links">
+          <h4>Suport &amp; Siguranță</h4>
+          <a href="faq.html#escrow">Protecție Escrow</a>
+          <a href="faq.html#securitate">Securitate &amp; 2FA</a>
+          <a href="faq.html#tranzactii">Comisioane &amp; Plăți</a>
+          <a href="contact.html">Raportează o Problemă</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 LootZone. Toate drepturile rezervate.</span>
+        <div class="footer-bottom-links">
+          <a href="faq.html">Termeni</a>
+          <a href="faq.html#securitate">Confidențialitate</a>
+          <a href="contact.html">Asistență 24/7</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <div class="scroll-top" title="Înapoi sus">↑</div>
+  <script src="js/main.js"></script>
+</body>
+</html>
